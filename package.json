@@ -1,0 +1,55 @@
+{
+  "name": "auraspay-vendure",
+  "version": "0.1.1",
+  "repository": {"type":"git","url":"git+https://github.com/AurasPayAdmin/auraspay-vendure.git"},
+  "author": "AurasPay",
+  "homepage": "https://auraspay.com",
+  "bugs": {"email":"support@auraspay.com"},
+  "description": "Vendure payment plugin for Bitcoin, USDT, USDC and EURC. Add crypto and stablecoin payments with AurasPay hosted checkout and signed webhooks.",
+  "keywords": [
+    "vendure-plugin",
+    "vendure",
+    "auraspay",
+    "crypto-payment-gateway",
+    "stablecoin-payments",
+    "cryptocurrency-payments",
+    "bitcoin",
+    "crypto-payments",
+    "bitcoin-payments",
+    "stablecoins",
+    "usdt",
+    "usdc",
+    "eurc",
+    "solana",
+    "ethereum",
+    "tron",
+    "bnb-chain"
+  ],
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "assets",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^12.0.1",
+    "@vendure/core": "~3.9.0"
+  },
+  "devDependencies": {
+    "@nestjs/core": "^12.7.4",
+    "@nestjs/platform-express": "^12.7.4",
+    "@vendure/core": "3.9.0",
+    "@vendure/create": "^3.9.0",
+    "@vendure/testing": "3.9.0",
+    "sql.js": "^1.13.0"
+  },
+  "scripts": {
+    "test": "node --test test.cjs"
+  }
+}
